@@ -1,9 +1,7 @@
 name: JobWatch
 
 on:
-  schedule:
-    # every 2 hours between 06:00 and 22:00 UTC (07:00-23:00 UK winter time)
-    - cron: "0 6-22/2 * * *"
+  # manual only: no schedule
   workflow_dispatch: {}
 
 permissions:
